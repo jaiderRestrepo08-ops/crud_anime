@@ -1,0 +1,161 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    
+}
+
+/* COLORES BASE */
+:root {
+    --negro: #0f0f0f;
+    --gris: #1a1a1a;
+    --rojo: #e10600;
+    --verde: #2ecc71;
+    --blanco: #f1f1f1;
+}
+
+/* BODY */
+body {
+    background-color: var(--negro);
+    color: var(--blanco);
+    padding: 30px;
+}
+
+/* CONTENEDOR FORMULARIO */
+.container_input {
+    background-image: url(../img/estaess.jpg);
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    box-shadow: 0 0 20px rgba(225, 6, 0, 0.2);
+    
+}
+
+.container_input h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: wheat;
+}
+
+/* MENSAJES */
+.container_input p {
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* FORMULARIO */
+.container_input form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.container_input input[type="text"] {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background-color: #111;
+    color: var(--blanco);
+}
+
+.container_input input::placeholder {
+    color: #aaa;
+}
+
+.container_input input[type="submit"] {
+    background-color: wheat;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.container_input input[type="submit"]:hover {
+    background-color: white;
+    color: #000;
+}
+
+/* TABLA */
+.tablas {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--gris);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+thead {
+    background-color: white;
+}
+
+thead th {
+    padding: 12px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+tbody tr {
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background-color: #222;
+}
+
+tbody th {
+    padding: 10px;
+    text-align: center;
+    font-weight: normal;
+    border-bottom: 1px solid #333;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a[href*="delete"] {
+    color: var(--rojo);
+    
+}
+
+a[href*="delete"]:hover {
+    color: #f56e6e;
+}
+
+a[href*="update"] {
+    color: var(--verde);
+}
+
+a[href*="update"]:hover {
+    color: #6dff9a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    .container_input {
+        max-width: 100%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}

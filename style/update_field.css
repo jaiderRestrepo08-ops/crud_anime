@@ -1,0 +1,66 @@
+body{
+    background-color: #000;
+}
+
+/* --- Estilos para Formulario de Edición (update_field.php) --- */
+.container_edit_field {
+    /* Mismo estilo de contenedor principal */
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    margin: 50px auto; /* Centrar verticalmente en la pantalla */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border-top: 5px solid var(--color-verde); /* Énfasis en que es una acción de modificación */
+    background-image: url(../img/estaess.jpg);
+}
+
+.container_edit_field h2 {
+    color: wheat; /* Color de acento para el título */
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #444;
+}
+
+.container_edit_field form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espacio entre campos */
+}
+
+/* Reutilizando el estilo de los campos de texto */
+.container_edit_field input[type="text"],
+.container_edit_field input[type="hidden"] {
+    /* Heredado de estilos generales, pero forzamos el color */
+    padding: 12px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    transition: border-color 0.3s;
+}
+
+.container_edit_field input[type="text"]:focus {
+    border-color: var(--color-rojo); /* Rojo para indicar el foco */
+    outline: none;
+}
+
+/* Botón de Acción Principal (Terminar) - Usando Verde */
+.container_edit_field input[type="submit"] {
+    margin-top: 10px;
+    padding: 15px 20px;
+    background-color: wheat; /* Verde para acción de guardar/éxito */
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.container_edit_field input[type="submit"]:hover {
+    background-color: white; /* Verde más oscuro al pasar el mouse */
+    transform: translateY(-1px);
+}
